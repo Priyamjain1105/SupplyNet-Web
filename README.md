@@ -1,7 +1,8 @@
 # SupplyNet — Multi-Agent Autonomous Fleet Route & Disruption Intelligence
 > ###  Zero Friction Logistics
 
-<img width="1152" height="648" alt="download (1) (1)" src="https://github.com/user-attachments/assets/a9851899-a3c9-4efe-94e9-ce68ab84f9c7" />
+<img width="1152" height="648" alt="download (1)" src="https://github.com/user-attachments/assets/cf614bd6-16c3-453c-b23d-c81b261d771f" />
+
 
 <table align="center">
   <tr>

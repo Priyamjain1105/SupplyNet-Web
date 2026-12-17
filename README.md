@@ -1,4 +1,30 @@
-# SupplyNet — Autonomous Fleet Route & Disruption Intelligence
+# SupplyNet — Multi-Agent Autonomous Fleet Route & Disruption Intelligence
+> ###  Zero Friction Logistics
+
+<img width="1152" height="648" alt="download (1) (1)" src="https://github.com/user-attachments/assets/a9851899-a3c9-4efe-94e9-ce68ab84f9c7" />
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://youtu.be/7Y4hcewd6bo">
+    <img width="1875" height="957" alt="compressed_2026-12-17_11-53" src="https://github.com/user-attachments/assets/d7692715-070d-4c54-9f25-ac06e53ecc86" />
+      </a>
+      <br />
+      <sub><b>Hands-on Demo Video</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
+       <img width="1878" height="969" alt="compressed_2026-12-17_11-50" src="https://github.com/user-attachments/assets/1a25f91e-5037-4ebc-9a36-8d12192a1e52" />
+      </a>
+      <br />
+      <sub><b>Live Preview</b></sub>
+    </td>
+  </tr>
+</table>
+
+
+
+
 
 SupplyNet is an enterprise logistics and autonomous fleet management platform featuring multi-objective route optimization, live GPS telematics simulation, disruption detection, and dynamic rerouting.
 

@@ -16,7 +16,7 @@
       <sub><b>Hands-on Demo Video</b></sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
+      <a href="https://supplynet-web.vercel.app/">
        <img width="1878" height="969" alt="compressed_2026-12-17_11-50" src="https://github.com/user-attachments/assets/1a25f91e-5037-4ebc-9a36-8d12192a1e52" />
       </a>
       <br />

@@ -5,7 +5,6 @@
 
 </p>
 
-<img width="1152" height="648" alt="Untitled design (8) (1)" src="https://github.com/user-attachments/assets/82ba2932-524b-4d87-b29b-3bbf18037237" />
 
 <table align="center">
   <tr>
@@ -33,6 +32,8 @@
 SupplyNet is an enterprise logistics and autonomous fleet management platform featuring multi-objective route optimization, live GPS telematics simulation, disruption detection, and dynamic rerouting.
 
 ---
+## Create Your Own Organisation
+<img width="1000"  alt="Untitled design (8) (1)" src="https://github.com/user-attachments/assets/82ba2932-524b-4d87-b29b-3bbf18037237" />
 
 ## 📖 Architecture & Telematics Guide
 For in-depth documentation on how the FastAPI simulation engine works, how the Flask routes synchronize with MySQL, and how the Google Maps tracking UI operates, please see:

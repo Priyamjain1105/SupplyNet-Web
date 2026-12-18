@@ -1,0 +1,1 @@
+At present sim_api is being used, in_testing and sim_api are same
